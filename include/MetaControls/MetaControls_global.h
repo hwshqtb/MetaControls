@@ -1,0 +1,12 @@
+#ifndef METACONTROLS_GLOBAL_H
+#define METACONTROLS_GLOBAL_H
+
+#include <QtCore/qglobal.h>
+
+#if defined(METACONTROLS_LIBRARY)
+    #define METACONTROLS_EXPORT Q_DECL_EXPORT
+#else
+    #define METACONTROLS_EXPORT Q_DECL_IMPORT
+#endif
+
+#endif // METACONTROLS_GLOBAL_H

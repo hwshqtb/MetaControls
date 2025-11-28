@@ -1,5 +1,5 @@
-./qtcreator
-./vscode
-./vs
-./build
-./install
+.qtcreator/
+.vscode/
+.vs/
+build/
+install/
